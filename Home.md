@@ -1,17 +1,18 @@
+# Conquering the Nodes
 
-# Determine research methodology
-Analyze requirements from assignment description.
-Design of algorithm.
-Create Project Schedule and Milestones.
-Assignment of Tasks
-Team progress meeting
+## Team formation
+lorem
 
 
-## table of contents
+## Project Planning
+  * [Analyze requirements from assignment description.](#1-analyze-requirements-from-assignment-description)
+  * [Design of algorithm.](#1-design-of-algorithm)
+  * [Create Project Schedule and Milestones.](#1-create-project-schedule-and-milestones)
+  * [Assignment of Tasks](#1-assignment-of-tasks)
+  * [Team progress meeting](#1-team-progress-meeting)
 
-will be generated
-
-## On the right
+## Selection of development tools
 
 side of this page.
+
 
