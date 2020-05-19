@@ -1,8 +1,13 @@
 # Conquering the Nodes
 
 ## Team formation
-lorem
-
+| Name  | Task |
+| ------------- | ------------- |
+| Muhamad Syafiq bin Romli  | Content Cell  |
+| Nur Nazurah Aqilah Mohd Asfan  | Content Cell  |
+| Md Taufiqur Rahman   | Content Cell  |
+| Nor Daina binti Mohamad Yunus   | Content Cell  |
+| Nur Aina Najihah binti Rusaini   | Content Cell  |
 
 ## Project Planning
   * [Analyze requirements from assignment description.](#1-analyze-requirements-from-assignment-description)
