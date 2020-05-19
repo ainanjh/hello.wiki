@@ -1,3 +1,17 @@
-- [### ## Project Planning:](#-------project-planning-)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+# Determine research methodology
+Analyze requirements from assignment description.
+Design of algorithm.
+Create Project Schedule and Milestones.
+Assignment of Tasks
+Team progress meeting
+
+
+## table of contents
+
+will be generated
+
+## On the right
+
+side of this page.
+
