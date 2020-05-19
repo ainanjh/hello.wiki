@@ -3,11 +3,11 @@
 ## Team formation
 | Name  | Task |
 | ------------- | ------------- |
-| Muhamad Syafiq bin Romli  | Content Cell  |
-| Nur Nazurah Aqilah Mohd Asfan  | Content Cell  |
-| Md Taufiqur Rahman   | Content Cell  |
-| Nor Daina binti Mohamad Yunus   | Content Cell  |
-| Nur Aina Najihah binti Rusaini   | Content Cell  |
+| Muhamad Syafiq bin Romli  |  |
+| Nur Nazurah Aqilah Mohd Asfan  |   |
+| Md Taufiqur Rahman   |   |
+| Nor Daina binti Mohamad Yunus   |   |
+| Nur Aina Najihah binti Rusaini   |  |
 
 ## Project Planning
   * [Analyze requirements from assignment description.](#1-analyze-requirements-from-assignment-description)
